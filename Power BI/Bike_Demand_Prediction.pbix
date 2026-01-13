@@ -1,0 +1,14 @@
+### 📊 Bike_Demand_Prediction.pbix
+
+This file contains the complete Power BI dashboard developed for the Bike Demand Prediction project. It includes data cleaning and transformation using Power Query, analytical calculations using DAX, and interactive visualizations for analyzing bike rental demand.
+
+The dashboard provides insights into historical demand trends, peak usage hours, and comparisons between actual and predicted bike demand. Built-in forecasting is used to estimate future demand based on historical patterns.
+
+The file serves as the core output of the project and supports data-driven decision-making for ensuring a stable supply of rental bikes in urban areas. To view and interact with the dashboard, open this file using Power BI Desktop.
+
+
+### 📊 Bike_Demand_Prediction.pbix
+
+This Power BI file contains the complete dashboard for bike demand analysis and prediction, including cleaned data, DAX calculations, interactive visualizations, and demand forecasting.
+
+
